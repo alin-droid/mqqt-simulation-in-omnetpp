@@ -1,0 +1,25 @@
+version 3
+run General-0-20260430-10:53:39-70480
+attr configname General
+attr datetime 20260430-10:53:39
+attr datetimef 20260430-105339
+attr experiment General
+attr inifile simulations/omnetpp.ini
+attr iterationvars ""
+attr iterationvarsd ""
+attr iterationvarsf ""
+attr measurement ""
+attr network mqtt_simulation.testBiblioteca
+attr processid 70480
+attr repetition 0
+attr replication #0
+attr resultdir results
+attr runnumber 0
+attr seedset 0
+config network mqtt_simulation.testBiblioteca
+config ned-path ../src
+config sim-time-limit 10s
+
+par testBiblioteca.node typename "\"mqtt_simulation.TestNode\""
+par testBiblioteca typename "\"mqtt_simulation.testBiblioteca\""
+
